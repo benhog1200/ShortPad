@@ -1,0 +1,12 @@
+{
+  "name": "ShortPad",
+  "version": "1.0",
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        { "path": "ShortPad.bin", "offset": 0 }
+      ]
+    }
+  ]
+}
